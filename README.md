@@ -43,7 +43,7 @@ Sebanyak **1.527 dari 12.468 pengamatan live chat (12,25%)** belum memiliki juml
 | Berkas | Isi |
 | --- | --- |
 | [EDA0nvTuber.ipynb](EDA0nvTuber.ipynb) | Notebook gabungan yang memuat pemuatan data, pemeriksaan kualitas, transformasi, visualisasi, korelasi, dan uji sensitivitas pencilan. |
-| Laporan EDA (DOCX) | Laporan UTS Bab 1–9 beserta tabel, visualisasi, dan lampiran kode. |
+| .[Laporan EDA (DOCX)](Doc/26MA41D007-RahmamManto-Laporan_EDA_vTuber.docx). | Laporan UTS Bab 1–9 beserta tabel, visualisasi, dan lampiran kode. |
 
 ## Cara menjalankan di Google Colab
 
