@@ -59,3 +59,6 @@ Tambahkan `/data/` dan `/figures/` ke `.gitignore` untuk menyimpan CSV dan ekspo
 ## Pengembangan lanjutan
 
 Laporan mengusulkan **regresi binomial negatif** untuk memprediksi jumlah Super Chat pada bulan berikutnya. Setelah cakupan pencatatan dan nilai nol diverifikasi, evaluasi dilakukan berdasarkan urutan waktu. Metrik yang diusulkan adalah **MAE**, dengan jumlah Super Chat bulan berjalan pada kanal yang sama sebagai prediksi acuan.
+
+## Videos 
+[Watch Here!](https://youtu.be/FCyGX5T1J2g)
